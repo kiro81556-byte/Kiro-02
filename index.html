@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JV Web Solutions - Desenvolvimento Web Futurista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="matrix-bg">
+        <div class="neon-waves">
+            <div class="wave wave-1"></div>
+            <div class="wave wave-2"></div>
+            <div class="wave wave-3"></div>
+            <div class="wave wave-4"></div>
+        </div>
+    </div>
+    
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-text">JV Web Solutions</span>
+            <span class="logo-bracket">/&gt;</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#services">Serviços</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contact">Contato</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="JV Web Solutions">JV Web Solutions</h1>
+            <p class="subtitle">Desenvolvendo o Futuro da Web</p>
+            <div class="typing-text">
+                <span class="code-symbol">$</span>
+                <span id="typed-text"></span>
+                <span class="cursor">|</span>
+            </div>
+            <button class="cta-button" onclick="scrollToSection('contact')">
+                <span>Iniciar Projeto</span>
+                <div class="button-glow"></div>
+            </button>
+        </div>
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="window-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="code-content">
+                    <pre><code><span class="keyword">function</span> <span class="function">createWebsite</span>() {
+  <span class="keyword">const</span> solution = <span class="keyword">new</span> <span class="class">JVWebSolutions</span>();
+  solution.<span class="method">design</span>(<span class="string">'futuristic'</span>);
+  solution.<span class="method">develop</span>(<span class="string">'cutting-edge'</span>);
+  <span class="keyword">return</span> solution.<span class="method">deploy</span>();
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2 class="section-title">Nossos Serviços</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="card-icon">🚀</div>
+                <h3>Desenvolvimento Web</h3>
+                <p>Sites modernos e responsivos com as tecnologias mais avançadas</p>
+                <ul class="tech-stack">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>React</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="card-icon">⚡</div>
+                <h3>Backend & APIs</h3>
+                <p>Sistemas robustos e escaláveis com Python e Node.js</p>
+                <ul class="tech-stack">
+                    <li>Python</li>
+                    <li>Django</li>
+                    <li>FastAPI</li>
+                    <li>Node.js</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="card-icon">🎨</div>
+                <h3>UI/UX Design</h3>
+                <p>Interfaces intuitivas com design futurista e inovador</p>
+                <ul class="tech-stack">
+                    <li>Figma</li>
+                    <li>Adobe XD</li>
+                    <li>Prototyping</li>
+                    <li>Animation</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="card-icon">🔒</div>
+                <h3>Segurança Web</h3>
+                <p>Proteção avançada e melhores práticas de segurança</p>
+                <ul class="tech-stack">
+                    <li>SSL/TLS</li>
+                    <li>OAuth</li>
+                    <li>Encryption</li>
+                    <li>Firewall</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <h2 class="section-title">Projetos Realizados</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <div class="project-placeholder">E-Commerce Futurista</div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Loja Virtual Premium</h3>
+                    <p>Plataforma de e-commerce com IA integrada</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <div class="project-placeholder">Dashboard Analytics</div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Sistema de Analytics</h3>
+                    <p>Dashboard em tempo real com visualizações 3D</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-image">
+                    <div class="project-placeholder">App Mobile</div>
+                </div>
+                <div class="portfolio-info">
+                    <h3>Aplicativo Corporativo</h3>
+                    <p>App híbrido com sincronização em nuvem</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2 class="section-title">Entre em Contato</h2>
+        <div class="contact-container">
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <input type="text" id="name" required>
+                    <label for="name">Nome</label>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" required>
+                    <label for="email">Email</label>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="5" required></textarea>
+                    <label for="message">Mensagem</label>
+                </div>
+                <button type="submit" class="submit-button">
+                    <span>Enviar Mensagem</span>
+                    <div class="button-glow"></div>
+                </button>
+            </form>
+            <div class="contact-info">
+                <div class="info-item">
+                    <span class="info-icon">📧</span>
+                    <span>contato@jvwebsolutions.com</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📱</span>
+                    <span>+55 (11) 99999-9999</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon">📍</span>
+                    <span>São Paulo, Brasil</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 JV Web Solutions. Todos os direitos reservados.</p>
+        <p class="footer-code">&lt;/&gt; Desenvolvido com tecnologia de ponta</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
